@@ -1,0 +1,2 @@
+INSERT INTO bid 
+VALUES (2)
