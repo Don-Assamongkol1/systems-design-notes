@@ -1,0 +1,1 @@
+# A single Redis instance for now only handles ~100-200k operations / second. 
